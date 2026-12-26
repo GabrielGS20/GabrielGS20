@@ -19,7 +19,7 @@ Hoje meu foco é **análise de dados com SQL e Python**: ETL, consultas analíti
 Começou como uma análise SQL/Python sobre 99 mil pedidos do e-commerce brasileiro Olist e está virando meu projeto principal de dados:
 
 - **Engenharia:** pipeline de ETL reproduzível, camada de *features* por pedido e correção de problemas reais de qualidade de dados (geolocalização, CEPs, distâncias impossíveis)
-- **EDA com hipóteses testadas:** o atraso nas entregas é fortemente geográfico — Alagoas atrasa 23,9% dos pedidos, contra ~5% em SP
+- **EDA com hipóteses testadas:** o atraso nas entregas é fortemente geográfico — Alagoas atrasa 23,9% dos pedidos, contra 5,9% em SP
 - **Modelo preditivo de atraso:** divisão temporal estrita (treino ≤ 2017, teste em 2018), sem vazamento de dados — HistGradientBoosting com ROC-AUC 0,670, quase o dobro da baseline em PR-AUC
 - **Segunda frente analítica:** previsão de demanda semanal com backtest temporal e segmentação de vendedores com K-Means
 - **Em andamento:** dashboard interativo em Streamlit com simulador do modelo
